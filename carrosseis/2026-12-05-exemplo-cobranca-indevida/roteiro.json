@@ -1,0 +1,31 @@
+{
+  "titulo": "Exemplo de formato: cobrança indevida",
+  "data": "2026-12-05T12:00:00-03:00",
+  "perfil": "raquelboffano_adv",
+  "slides": [
+    {"tipo": "hook", "fundo": "dark", "etiqueta": "Consumidor",
+     "titulo": "Apareceu uma cobrança que você não reconhece?", "destaque": ["não reconhece"],
+     "texto": "Saiba o que fazer antes de pagar."},
+    {"fundo": "light",
+     "titulo": "Muita gente paga para evitar dor de cabeça e perde dinheiro.",
+     "texto": "Guarde provas e peça explicações por escrito antes de qualquer pagamento."},
+    {"fundo": "light", "etiqueta": "Passo 1",
+     "titulo": "Reúna comprovantes e registros.", "destaque": ["comprovantes"],
+     "texto": "Faturas, prints, protocolos de atendimento e e-mails ajudam a mostrar o que aconteceu."},
+    {"fundo": "light", "etiqueta": "Passo 2",
+     "titulo": "Conteste pelos canais oficiais da empresa.", "destaque": ["canais oficiais"],
+     "texto": "Anote data, hora e número de protocolo de cada contato."},
+    {"tipo": "quote", "fundo": "dark",
+     "titulo": "“E se a empresa não resolver?”",
+     "texto": "Existem outros caminhos, como órgãos de defesa do consumidor. Cada caso pede uma análise própria."},
+    {"fundo": "light",
+     "titulo": "Cada situação tem detalhes que mudam a resposta.",
+     "texto": "Uma advogada analisa os documentos e orienta o melhor caminho."},
+    {"fundo": "dark", "etiqueta": "Salve",
+     "titulo": "Salve e compartilhe com quem precisa ver isso.", "destaque": ["compartilhe"],
+     "texto": "Ficou com alguma dúvida? Me chama no direct.",
+     "assinatura": "Raquel Boffano Cunha · Advogada · OAB/SP 557.269"}
+  ],
+  "legenda": "Exemplo de formato apenas para teste de renderização. Não publicar.",
+  "_observacao": "Pasta de exemplo para testar o workflow. Pode ser apagada depois."
+}
