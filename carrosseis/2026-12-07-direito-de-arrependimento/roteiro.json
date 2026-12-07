@@ -1,0 +1,31 @@
+{
+  "titulo": "Comprou pela internet e se arrependeu? Você tem 7 dias",
+  "data": "2026-12-07T11:30:00-03:00",
+  "perfil": "raquelboffano_adv",
+  "slides": [
+    {"tipo": "hook", "fundo": "dark", "etiqueta": "Consumidor",
+     "titulo": "Comprou pela internet e se arrependeu? Você tem 7 dias.", "destaque": ["7 dias"],
+     "texto": "O Código de Defesa do Consumidor prevê o direito de arrependimento."},
+    {"fundo": "light",
+     "titulo": "Esse direito vale para compras feitas fora da loja.",
+     "texto": "Site, aplicativo, telefone ou porta a porta. Você não precisa explicar o motivo da desistência."},
+    {"fundo": "light", "etiqueta": "Prazo",
+     "titulo": "São 7 dias, contados da assinatura ou do recebimento.", "destaque": ["7 dias"],
+     "texto": "A contagem começa na assinatura do contrato ou no recebimento do produto ou serviço.\n(CDC, art. 49)"},
+    {"fundo": "light", "etiqueta": "Reembolso",
+     "titulo": "O que você pagou deve ser devolvido.", "destaque": ["devolvido"],
+     "texto": "Os valores pagos voltam de imediato e com correção monetária.\n(CDC, art. 49, parágrafo único)"},
+    {"tipo": "quote", "fundo": "dark",
+     "titulo": "“E se eu comprei dentro da loja?”",
+     "texto": "Em regra, o art. 49 não se aplica a compras presenciais. A troca depende da política da loja ou de defeito no produto."},
+    {"fundo": "light",
+     "titulo": "Cada situação tem detalhes que mudam a resposta.",
+     "texto": "Guarde comprovantes, e-mails e protocolos. Uma advogada analisa o seu caso e orienta o melhor caminho."},
+    {"fundo": "dark", "etiqueta": "Salve",
+     "titulo": "Salve e compartilhe com quem compra por impulso.", "destaque": ["compartilhe"],
+     "texto": "Ficou com alguma dúvida? Me chama no direct.",
+     "assinatura": "Raquel Boffano Cunha · Advogada · OAB/SP 557.269"}
+  ],
+  "legenda": "Fez uma compra pela internet, pelo aplicativo ou por telefone e se arrependeu? O Código de Defesa do Consumidor prevê o direito de arrependimento.\n\nO prazo é de 7 dias, contados da assinatura do contrato ou do recebimento do produto ou serviço, e vale para compras feitas fora do estabelecimento comercial (CDC, art. 49). Não é preciso explicar o motivo.\n\nSe você desistir dentro do prazo, os valores pagos devem ser devolvidos de imediato, com correção monetária.\n\nCompras feitas dentro da loja, em regra, não têm esse direito. A troca depende da política do estabelecimento ou de defeito no produto.\n\nSalve este post e compartilhe com quem precisa ver isso.\n\n#direitodoconsumidor #cdc #direitodearrependimento #comprasonline #consumidor #advogada #advocacia #saojosedoscampos #sjc #valedoparaiba",
+  "_observacao": "Postagem de teste aprovada para publicação imediata. Fontes: CDC art. 49 (Lei 8.078/1990); Idec; TJDFT."
+}
