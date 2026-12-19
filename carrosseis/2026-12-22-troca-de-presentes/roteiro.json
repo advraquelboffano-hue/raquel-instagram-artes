@@ -1,0 +1,71 @@
+{
+  "titulo": "Presente que não serviu: a loja é obrigada a trocar?",
+  "data": "2026-12-22T12:00:00-03:00",
+  "perfil": "raquelboffano_adv",
+  "slides": [
+    {
+      "tipo": "hook",
+      "fundo": "dark",
+      "etiqueta": "Consumidor",
+      "titulo": "Ganhou presente que não serviu? A loja é obrigada a trocar?",
+      "destaque": [
+        "obrigada a trocar"
+      ],
+      "texto": "Depende de uma pergunta: o produto tem defeito?"
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "Sem defeito",
+      "titulo": "Sem defeito, a troca depende da loja.",
+      "destaque": [
+        "depende da loja"
+      ],
+      "texto": "Em loja física, o CDC não obriga a trocar produto sem defeito. Vale a política da loja, desde que ela tenha informado com clareza na hora da compra."
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "Com defeito",
+      "titulo": "Com defeito, a lei protege você.",
+      "destaque": [
+        "a lei protege"
+      ],
+      "texto": "O fornecedor tem 30 dias para resolver. Se não resolver, você escolhe: troca, dinheiro de volta ou abatimento no preço.\n(CDC, art. 18, §1º)"
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "Prazo",
+      "titulo": "Para reclamar, são 30 ou 90 dias.",
+      "destaque": [
+        "30 ou 90 dias"
+      ],
+      "texto": "Defeito aparente: 30 dias para produto não durável e 90 dias para durável, contados da entrega.\n(CDC, art. 26)"
+    },
+    {
+      "tipo": "quote",
+      "fundo": "dark",
+      "titulo": "“E se a compra foi online?”",
+      "texto": "Quem comprou pela internet ou por telefone pode desistir em até 7 dias, sem dar motivo.\n(CDC, art. 49)"
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "Guarde",
+      "titulo": "Guarde os comprovantes.",
+      "destaque": [
+        "comprovantes"
+      ],
+      "texto": "Nota fiscal, embalagem, etiqueta e termo de garantia ajudam a provar a compra. Cada caso tem detalhes que mudam a resposta."
+    },
+    {
+      "fundo": "dark",
+      "etiqueta": "Salve",
+      "titulo": "Salve para a hora da troca.",
+      "destaque": [
+        "Salve"
+      ],
+      "texto": "Ficou com alguma dúvida? Me chama no direct.",
+      "assinatura": "Raquel Boffano Cunha · Advogada · OAB/SP 557.269"
+    }
+  ],
+  "legenda": "Ganhou um presente que não serviu ou veio com defeito? A regra muda conforme a situação.\n\nSem defeito, em loja física, a troca não é obrigatória pelo CDC. Vale a política da loja, desde que informada com clareza na hora da compra.\n\nCom defeito, o fornecedor tem 30 dias para resolver. Se não resolver, você pode escolher entre a troca do produto, a devolução do valor pago ou o abatimento proporcional do preço (CDC, art. 18, §1º). Para reclamar de defeito aparente, o prazo é de 30 dias (não duráveis) ou 90 dias (duráveis), contados da entrega (CDC, art. 26).\n\nCompras feitas pela internet ou por telefone permitem desistir em até 7 dias, sem motivo (CDC, art. 49).\n\nGuarde nota fiscal, embalagem e garantia. Salve este post para a hora da troca.\n\n#direitodoconsumidor #cdc #trocadepresentes #natal #consumidor #advogada #advocacia #saojosedoscampos #sjc #valedoparaiba",
+  "_observacao": "Fontes: CDC arts. 18, 26 e 49 (Lei 8.078/1990, Planalto); orientação do Procon-SP sobre troca sem defeito."
+}
