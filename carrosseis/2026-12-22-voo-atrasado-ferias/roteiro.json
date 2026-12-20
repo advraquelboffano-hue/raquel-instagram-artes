@@ -1,0 +1,31 @@
+{
+  "titulo": "Voo atrasado nas férias? A companhia tem deveres",
+  "data": "2026-12-22T12:00:00-03:00",
+  "perfil": "raquelboffano_adv",
+  "slides": [
+    {"tipo": "hook", "fundo": "dark", "etiqueta": "Viagens",
+     "titulo": "Voo atrasado nas férias? A companhia tem deveres.", "destaque": ["deveres"],
+     "texto": "As regras da ANAC para atrasos e cancelamentos mudaram em outubro de 2026."},
+    {"fundo": "light", "etiqueta": "Alimentação",
+     "titulo": "Mais de 2 horas de espera: alimentação.", "destaque": ["2 horas"],
+     "texto": "A companhia deve oferecer alimentação adequada, por crédito, refeição ou solução equivalente.\n(Res. ANAC 400/2016, art. 27)"},
+    {"fundo": "light", "etiqueta": "Hospedagem",
+     "titulo": "Mais de 4 horas e pernoite: hospedagem.", "destaque": ["4 horas"],
+     "texto": "Com transporte de ida e volta entre o aeroporto e o local. Quem mora na cidade do aeroporto pode receber só o transporte.\n(Res. ANAC 400/2016, art. 27)"},
+    {"fundo": "light", "etiqueta": "Escolha",
+     "titulo": "Atraso de mais de 4 horas ou cancelamento: você escolhe.", "destaque": ["você escolhe"],
+     "texto": "Reacomodação, reembolso ou outra modalidade de transporte. O reembolso deve sair em até 7 dias do pedido.\n(Res. ANAC 400/2016, arts. 21 e 29)"},
+    {"tipo": "quote", "fundo": "dark",
+     "titulo": "“Atrasou por causa do tempo. Não tenho direito a nada?”",
+     "texto": "A ANAC informa que alimentação e hospedagem continuam devidas mesmo em caso fortuito ou força maior. Já a indenização por danos depende de cada caso."},
+    {"fundo": "light",
+     "titulo": "Guarde as provas e reclame primeiro à companhia.",
+     "texto": "Salve cartão de embarque, e-mails, prints dos avisos e comprovantes de gastos. Sem solução, registre a reclamação na plataforma Anac Passageiro."},
+    {"fundo": "dark", "etiqueta": "Salve",
+     "titulo": "Salve e compartilhe com quem vai viajar.", "destaque": ["compartilhe"],
+     "texto": "Ficou com alguma dúvida? Me chama no direct.",
+     "assinatura": "Raquel Boffano Cunha · Advogada · OAB/SP 557.269"}
+  ],
+  "legenda": "Viagem de fim de ano e o voo atrasou ou foi cancelado? A ANAC atualizou as regras de assistência ao passageiro, com vigência desde 26/10/2026 (Resolução ANAC 813/2026, que alterou a Resolução 400/2016).\n\nPor atraso superior a 2 horas, a companhia deve oferecer alimentação adequada (crédito, refeição ou solução equivalente). Se o atraso superar 4 horas e houver necessidade de pernoite, deve oferecer hospedagem e transporte de ida e volta ao aeroporto (art. 27).\n\nNos casos de atraso superior a 4 horas, cancelamento ou interrupção do voo, quem escolhe entre reacomodação, reembolso ou execução do serviço por outra modalidade de transporte é o passageiro (art. 21). O reembolso deve ser feito em até 7 dias do pedido (art. 29).\n\nSegundo a ANAC, a assistência material continua devida mesmo em caso fortuito ou força maior. Eventual indenização por danos depende da análise de cada caso.\n\nGuarde cartão de embarque, e-mails, prints dos avisos e comprovantes de gastos. Primeiro procure a companhia; se não resolver, registre a reclamação na plataforma Anac Passageiro.\n\nConteúdo informativo, que não substitui a análise de um caso concreto. Salve este post e compartilhe com quem vai viajar.\n\n#direitodoconsumidor #direitodopassageiro #anac #vooatrasado #vooscancelados #viagem #ferias #consumidor #advogada #advocacia #saojosedoscampos #sjc #valedoparaiba",
+  "_observacao": "Fontes: Resolução ANAC 400/2016 (arts. 20, 21, 27, 29) e Resolução ANAC 813/2026 (DOU 25/09/2026, vigência 26/10/2026); nota da ANAC sobre atualização das regras (gov.br/anac)."
+}

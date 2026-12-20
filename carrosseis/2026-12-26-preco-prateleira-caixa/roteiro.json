@@ -1,0 +1,31 @@
+{
+  "titulo": "Preço da prateleira diferente do caixa? Pague o menor",
+  "data": "2026-12-26T12:00:00-03:00",
+  "perfil": "raquelboffano_adv",
+  "slides": [
+    {"tipo": "hook", "fundo": "dark", "etiqueta": "Compras",
+     "titulo": "Preço da prateleira diferente do caixa? Pague o menor.", "destaque": ["o menor"],
+     "texto": "A Lei 10.962/2004 traz uma regra para quando os preços divergem."},
+    {"fundo": "light", "etiqueta": "A regra",
+     "titulo": "Dois preços para o mesmo produto? Vale o menor.", "destaque": ["o menor"],
+     "texto": "Se os sistemas de informação de preços do estabelecimento divergem, o consumidor paga o menor deles.\n(Lei 10.962/2004, art. 5º)"},
+    {"fundo": "light", "etiqueta": "Loja física",
+     "titulo": "O preço deve estar claro para quem compra.",
+     "texto": "Etiqueta, embalagem ou código de barras. Com código de barras, deve haver leitoras ópticas para consulta.\n(Lei 10.962/2004, arts. 2º e 4º)"},
+    {"fundo": "light", "etiqueta": "Loja virtual",
+     "titulo": "Na internet, o preço à vista aparece junto ao produto.", "destaque": ["preço à vista"],
+     "texto": "A divulgação deve ser ostensiva, junto à imagem ou à descrição do produto.\n(Lei 10.962/2004, art. 2º, III)"},
+    {"tipo": "quote", "fundo": "dark",
+     "titulo": "“A loja diz que foi erro de etiqueta.”",
+     "texto": "Oferta precisa obriga o fornecedor (CDC, arts. 30 e 35). Cada caso tem detalhes, então registre o que foi anunciado e peça a correção."},
+    {"fundo": "light",
+     "titulo": "Registre o preço antes de pagar.",
+     "texto": "Fotografie a etiqueta ou o anúncio e guarde o cupom fiscal. Sem solução na loja, o Procon pode receber a sua reclamação."},
+    {"fundo": "dark", "etiqueta": "Salve",
+     "titulo": "Salve antes das liquidações de janeiro.", "destaque": ["Salve"],
+     "texto": "Ficou com alguma dúvida? Me chama no direct.",
+     "assinatura": "Raquel Boffano Cunha · Advogada · OAB/SP 557.269"}
+  ],
+  "legenda": "Viu um preço na prateleira e outro no caixa? A Lei 10.962/2004 traz uma regra para essa situação.\n\nSe houver divergência entre os sistemas de informação de preços do estabelecimento, o consumidor paga o menor deles (art. 5º).\n\nNa loja física, o preço deve ser informado de forma clara, por etiqueta, embalagem ou código de barras, e quem usa código de barras deve oferecer leitoras ópticas para consulta (arts. 2º e 4º). Na loja virtual, o preço à vista deve aparecer de forma ostensiva, junto à imagem ou à descrição do produto (art. 2º, III).\n\nAlém disso, a informação ou publicidade suficientemente precisa obriga o fornecedor (CDC, art. 30). Se ele recusar cumprir a oferta, o consumidor pode, à sua escolha, exigir o cumprimento, aceitar produto ou serviço equivalente ou desistir com restituição do valor pago (CDC, art. 35).\n\nFotografe a etiqueta ou o anúncio e guarde o cupom fiscal. Se a loja não resolver, o Procon pode receber a reclamação.\n\nConteúdo informativo, que não substitui a análise de um caso concreto. Salve este post antes das liquidações de janeiro.\n\n#direitodoconsumidor #cdc #lei10962 #precoscorretos #liquidacao #consumidor #advogada #advocacia #saojosedoscampos #sjc #valedoparaiba",
+  "_observacao": "Fontes: Lei 10.962/2004 (arts. 2º, 4º, 5º) e CDC (Lei 8.078/1990, arts. 30 e 35), texto no Planalto."
+}
