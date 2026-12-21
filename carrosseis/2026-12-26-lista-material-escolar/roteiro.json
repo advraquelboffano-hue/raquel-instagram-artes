@@ -11,7 +11,11 @@
       "destaque": [
         "papel higiênico"
       ],
-      "texto": "Entenda a regra antes de sair comprando."
+      "texto": "Entenda a regra antes de sair comprando.",
+      "capa": "destaque",
+      "palavra_grande": "MATERIAL\nESCOLAR?",
+      "palavra_cor": "ESCOLAR?",
+      "marca": "?"
     },
     {
       "fundo": "light",

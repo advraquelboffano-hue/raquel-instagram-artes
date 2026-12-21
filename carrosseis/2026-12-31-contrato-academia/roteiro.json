@@ -1,0 +1,71 @@
+{
+  "titulo": "Vai se matricular em academia em janeiro? Leia o contrato antes de assinar.",
+  "data": "2026-12-31T12:00:00-03:00",
+  "perfil": "raquelboffano_adv",
+  "slides": [
+    {
+      "tipo": "hook",
+      "fundo": "dark",
+      "etiqueta": "Consumidor",
+      "titulo": "Vai se matricular em academia em janeiro? Leia o contrato antes de assinar.",
+      "destaque": [
+        "Leia o contrato"
+      ],
+      "texto": "O CDC traz regras sobre informação e sobre cláusulas de contrato.",
+      "capa": "destaque",
+      "palavra_grande": "LEIA O\nCONTRATO.",
+      "palavra_cor": "CONTRATO.",
+      "marca": "§"
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "Informação",
+      "titulo": "Você tem direito a informação clara.",
+      "destaque": [
+        "informação clara"
+      ],
+      "texto": "O consumidor deve receber informação adequada e clara sobre o serviço, o preço e as condições.\n(CDC, art. 6º, III)"
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "Antes de assinar",
+      "titulo": "O contrato só obriga se você puder conhecê-lo antes.",
+      "destaque": [
+        "conhecê-lo antes"
+      ],
+      "texto": "Contratos não obrigam o consumidor se ele não teve oportunidade de conhecer o conteúdo antes ou se o texto dificulta a compreensão.\n(CDC, art. 46)"
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "Cláusulas",
+      "titulo": "Cláusulas que limitam direitos devem vir em destaque.",
+      "destaque": [
+        "em destaque"
+      ],
+      "texto": "Nos contratos de adesão, as cláusulas que limitam direitos do consumidor devem ser redigidas com destaque, para fácil compreensão.\n(CDC, art. 54, §4º)"
+    },
+    {
+      "tipo": "quote",
+      "fundo": "dark",
+      "titulo": "“E se o contrato tiver multa ou cláusula abusiva?”",
+      "texto": "São nulas as cláusulas que criem obrigações abusivas ou coloquem o consumidor em desvantagem exagerada (CDC, art. 51, IV). Cada caso é analisado individualmente."
+    },
+    {
+      "fundo": "light",
+      "titulo": "Peça uma cópia e guarde tudo.",
+      "texto": "Peça cópia do contrato, guarde comprovantes de pagamento e anote o que foi prometido na venda. Na contratação fora do estabelecimento, como por telefone ou internet, o CDC prevê 7 dias para desistir (art. 49)."
+    },
+    {
+      "fundo": "dark",
+      "etiqueta": "Salve",
+      "titulo": "Salve e compartilhe com quem vai começar o ano treinando.",
+      "destaque": [
+        "compartilhe"
+      ],
+      "texto": "Ficou com alguma dúvida? Me chama no direct.",
+      "assinatura": "Raquel Boffano Cunha · Advogada · OAB/SP 557.269"
+    }
+  ],
+  "legenda": "Vai se matricular em academia ou outro serviço no começo do ano? Vale ler o contrato com calma antes de assinar.\n\nO Código de Defesa do Consumidor traz regras importantes:\n• o consumidor tem direito à informação adequada e clara sobre o serviço, o preço e as condições (art. 6º, III);\n• o contrato não obriga o consumidor se ele não teve oportunidade de conhecer o conteúdo antes, ou se o texto dificulta a compreensão (art. 46);\n• nos contratos de adesão, as cláusulas que limitam direitos do consumidor devem ser redigidas com destaque (art. 54, §4º);\n• são nulas as cláusulas abusivas, que coloquem o consumidor em desvantagem exagerada (art. 51, IV). Cada caso é analisado individualmente.\n\nPeça cópia do contrato e guarde comprovantes e o que foi prometido na venda. Se a contratação for feita fora do estabelecimento, como por telefone ou internet, o CDC prevê 7 dias para desistir (art. 49).\n\nConteúdo informativo, que não substitui a análise de um caso concreto. Salve este post e compartilhe com quem vai começar o ano treinando.\n\n#direitodoconsumidor #cdc #contrato #academia #clausulaabusiva #consumidor #advogada #advocacia #saojosedoscampos #sjc #valedoparaiba",
+  "_observacao": "Fonte: CDC (Planalto), arts. 6 III, 46, 49, 51 IV e 54 par. 4."
+}
