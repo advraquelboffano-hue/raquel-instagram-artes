@@ -12,7 +12,7 @@
   {
     "data": "2026-12-23",
     "etiqueta": "Pergunte",
-    "titulo": "Qual é a sua dúvida de consumidor?",
+    "titulo": "Qual é a sua dúvida? Consumidor ou pensão.",
     "destaque": [
       "dúvida"
     ],
@@ -21,12 +21,12 @@
   },
   {
     "data": "2026-12-24",
-    "etiqueta": "Compras",
-    "titulo": "Preço da prateleira diferente do caixa? Pague o menor.",
+    "etiqueta": "Pensão",
+    "titulo": "Ação de alimentos: quem pode pedir?",
     "destaque": [
-      "o menor"
+      "quem pode pedir"
     ],
-    "texto": "Hoje no feed: o que a Lei 10.962/2004 (art. 5º) prevê quando os preços divergem. Boas festas!",
+    "texto": "Hoje no feed: como funciona o pedido e como o valor é definido. Boas festas!",
     "fundo": "dark"
   },
   {
@@ -52,11 +52,11 @@
   {
     "data": "2026-12-27",
     "etiqueta": "Dica de domingo",
-    "titulo": "Guarde seus comprovantes.",
+    "titulo": "O direito a alimentos não pode ser renunciado.",
     "destaque": [
-      "comprovantes"
+      "não pode ser renunciado"
     ],
-    "texto": "Nota fiscal, prints do anúncio, protocolos e conversas ajudam se você precisar reclamar.",
+    "texto": "Ele pode deixar de ser exercido, mas a renúncia é vedada (Código Civil, art. 1.707).",
     "fundo": "dark"
   },
   {
@@ -71,12 +71,12 @@
   },
   {
     "data": "2026-12-29",
-    "etiqueta": "Consumidor",
-    "titulo": "A oferta obriga.",
+    "etiqueta": "Pensão",
+    "titulo": "Mudou a situação financeira? A pensão pode ser revista.",
     "destaque": [
-      "obriga"
+      "pode ser revista"
     ],
-    "texto": "Hoje no feed: o que o CDC prevê quando a loja não cumpre o que anunciou.",
+    "texto": "Hoje no feed: o que o Código Civil prevê (art. 1.699).",
     "fundo": "dark"
   },
   {
