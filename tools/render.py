@@ -51,6 +51,19 @@ p { font-size: 38px; line-height: 1.45; font-weight: 400; max-width: 860px; whit
 .dot { width: 12px; height: 12px; border-radius: 50%; background: currentColor; opacity: .35; }
 .dot.on { background: var(--coral); opacity: 1; width: 36px; border-radius: 6px; }
 .quote h1 { color: var(--amber); }
+.big .main { justify-content: center; }
+.big .kicker { font-family: 'Inter', sans-serif; font-weight: 900; text-transform: uppercase;
+     font-size: 150px; line-height: .98; letter-spacing: -4px; color: var(--dark_text);
+     white-space: pre-line; }
+.big .kicker .hl { color: var(--amber); }
+.big .bigmark { position: absolute; right: 40px; top: 210px; font-family: 'Playfair Display', Georgia, serif;
+     font-size: 760px; line-height: 1; font-weight: 700; color: var(--coral); opacity: .16; }
+.big .band { background: var(--coral); color: #fff; padding: 38px 88px; margin: 64px -88px 0 -88px;
+     border-radius: 0; }
+.big .band h1 { font-size: 60px; line-height: 1.15; }
+.big .band h1 em { font-style: normal; color: #F6F1E7; text-decoration: underline;
+     text-decoration-color: var(--amber); text-decoration-thickness: 6px; text-underline-offset: 8px; }
+.big p { margin-top: 40px; }
 .deco { position: absolute; right: -160px; bottom: -160px; width: 520px; height: 520px;
         border-radius: 50%; border: 3px solid var(--coral); opacity: .18; }
 """
@@ -72,6 +85,19 @@ def slide_html(s, i, n, perfil):
     dots = "".join(f'<span class="dot{" on" if k == i else ""}"></span>' for k in range(n))
     nxt = "ARRASTE →" if i < n - 1 else ""
     deco = '<div class="deco"></div>' if tone == "dark" else ""
+    if kind == "hook" and s.get("capa") == "destaque":
+        kick = esc(s["palavra_grande"])
+        if s.get("palavra_cor"):
+            kick = kick.replace(esc(s["palavra_cor"]), f'<span class="hl">{esc(s["palavra_cor"])}</span>', 1)
+        mark = esc(s.get("marca", "?"))
+        vars_ = ";".join(f"--{k}:{v}" for k, v in PALETTE.items())
+        return f"""<!doctype html><html><head><meta charset="utf-8"><style>:root{{{vars_}}}{CSS}</style></head>
+<body><div class="slide dark hook big"><div class="bigmark">{mark}</div>
+<div class="top"><span>@{esc(perfil)}</span>{pill}</div>
+<div class="main"><div class="kicker">{kick}</div>
+<div class="band"><h1>{title}</h1></div>{body}</div>
+<div class="bottom"><span>{i + 1:02d}/{n:02d}</span><span class="dots">{dots}</span><span>{nxt}</span></div>
+</div></body></html>"""
     vars_ = ";".join(f"--{k}:{v}" for k, v in PALETTE.items())
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>:root{{{vars_}}}{CSS}</style></head>
 <body><div class="slide {tone} {kind}">{deco}
