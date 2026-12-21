@@ -94,7 +94,7 @@ def slide_html(s, i, n, perfil):
         return f"""<!doctype html><html><head><meta charset="utf-8"><style>:root{{{vars_}}}{CSS}</style></head>
 <body><div class="slide dark hook big"><div class="bigmark">{mark}</div>
 <div class="top"><span>@{esc(perfil)}</span>{pill}</div>
-<div class="main"><div class="kicker">{kick}</div>
+<div class="main"><div class="kicker" style="font-size:{int(s.get("palavra_px", 150))}px">{kick}</div>
 <div class="band"><h1>{title}</h1></div>{body}</div>
 <div class="bottom"><span>{i + 1:02d}/{n:02d}</span><span class="dots">{dots}</span><span>{nxt}</span></div>
 </div></body></html>"""
