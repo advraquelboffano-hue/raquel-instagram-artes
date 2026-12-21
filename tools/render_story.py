@@ -30,6 +30,12 @@ p{font-size:44px;line-height:1.45;white-space:pre-line}
 """ % P
 
 
+import base64, os
+_F = os.environ.get("PLAYFAIR_WOFF2")
+if _F and os.path.exists(_F):
+    CSS = "@font-face{font-family:'Playfair Display';font-weight:700;src:url(data:font/woff2;base64,%s) format('woff2')}" % base64.b64encode(open(_F,"rb").read()).decode() + CSS
+
+
 def e(x):
     return html.escape(x or "")
 

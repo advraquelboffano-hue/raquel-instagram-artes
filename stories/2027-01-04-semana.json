@@ -1,0 +1,72 @@
+[
+  {
+    "data": "2027-01-04",
+    "etiqueta": "Pergunte",
+    "titulo": "Dúvida sobre pensão alimentícia?",
+    "destaque": [
+      "pensão alimentícia"
+    ],
+    "texto": "Me envie por direct. As perguntas mais frequentes viram posts aqui no perfil.",
+    "fundo": "light"
+  },
+  {
+    "data": "2027-01-05",
+    "etiqueta": "Pensão",
+    "titulo": "Pix Pensão: a transferência automática da pensão.",
+    "destaque": [
+      "Pix Pensão"
+    ],
+    "texto": "Hoje no feed: o que a Lei 15.479/2026 prevê. Ela entra em vigor em julho de 2027.",
+    "fundo": "dark"
+  },
+  {
+    "data": "2027-01-06",
+    "etiqueta": "Você sabia?",
+    "titulo": "Não há percentual fixo de pensão previsto em lei.",
+    "destaque": [
+      "percentual fixo"
+    ],
+    "texto": "O valor considera a necessidade de quem pede e os recursos de quem paga (Código Civil, art. 1.694, §1º).",
+    "fundo": "light"
+  },
+  {
+    "data": "2027-01-07",
+    "etiqueta": "Pensão",
+    "titulo": "Ação de alimentos: quem pode pedir?",
+    "destaque": [
+      "quem pode pedir"
+    ],
+    "texto": "Hoje no feed: como funciona o pedido e como o valor é definido.",
+    "fundo": "dark"
+  },
+  {
+    "data": "2027-01-08",
+    "etiqueta": "Dica",
+    "titulo": "Guarde comprovantes de despesas e de pagamentos.",
+    "destaque": [
+      "comprovantes"
+    ],
+    "texto": "Recibos, notas e extratos ajudam a demonstrar necessidades e pagamentos.",
+    "fundo": "light"
+  },
+  {
+    "data": "2027-01-09",
+    "etiqueta": "Pensão",
+    "titulo": "Pensão atrasada: o que diz o CPC?",
+    "destaque": [
+      "o que diz o CPC"
+    ],
+    "texto": "Hoje no feed: intimação, protesto, prisão civil e desconto em folha.",
+    "fundo": "dark"
+  },
+  {
+    "data": "2027-01-10",
+    "etiqueta": "Dica de domingo",
+    "titulo": "O direito a alimentos não pode ser renunciado.",
+    "destaque": [
+      "não pode ser renunciado"
+    ],
+    "texto": "Ele pode deixar de ser exercido, mas a renúncia é vedada (Código Civil, art. 1.707).",
+    "fundo": "light"
+  }
+]

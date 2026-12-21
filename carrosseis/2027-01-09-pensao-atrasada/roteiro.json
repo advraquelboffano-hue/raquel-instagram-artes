@@ -1,0 +1,75 @@
+{
+  "titulo": "Pensão atrasada? Veja o que diz o CPC sobre a cobrança.",
+  "data": "2027-01-09T12:00:00-03:00",
+  "perfil": "raquelboffano_adv",
+  "slides": [
+    {
+      "tipo": "hook",
+      "fundo": "dark",
+      "etiqueta": "Pensão alimentícia",
+      "titulo": "Pensão atrasada? Veja o que diz o CPC sobre a cobrança.",
+      "destaque": [
+        "o que diz o CPC"
+      ],
+      "texto": "Prazo, protesto e prisão civil, em linguagem simples.",
+      "capa": "destaque",
+      "palavra_grande": "PENSÃO\nATRASADA?",
+      "palavra_cor": "ATRASADA?",
+      "marca": "?"
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "A cobrança",
+      "titulo": "O devedor é intimado e tem 3 dias.",
+      "destaque": [
+        "3 dias"
+      ],
+      "texto": "No cumprimento da decisão, o devedor é intimado para, em 3 dias, pagar o débito, provar que já pagou ou justificar a impossibilidade de pagar.\n(CPC, art. 528)"
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "Sem pagamento",
+      "titulo": "Protesto e prisão civil são possíveis.",
+      "destaque": [
+        "prisão civil"
+      ],
+      "texto": "Se não houver pagamento nem justificativa aceita, o juiz manda protestar a decisão e pode decretar a prisão civil do devedor por 1 a 3 meses.\n(CPC, art. 528, §§1º e 3º)"
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "Justificativa",
+      "titulo": "Só a impossibilidade absoluta justifica.",
+      "destaque": [
+        "impossibilidade absoluta"
+      ],
+      "texto": "Somente a impossibilidade absoluta de pagar justifica o inadimplemento.\n(CPC, art. 528, §2º)"
+    },
+    {
+      "tipo": "quote",
+      "fundo": "dark",
+      "titulo": "“Qualquer dívida leva à prisão?”",
+      "texto": "Pela Súmula 309 do STJ, o débito que autoriza a prisão civil é o das três prestações anteriores ao ajuizamento da execução e das que vencerem durante o processo. Parcelas mais antigas podem ser cobradas por outros meios."
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "Desconto em folha",
+      "titulo": "O desconto em folha tem limite.",
+      "destaque": [
+        "limite"
+      ],
+      "texto": "Quando o devedor é empregado, servidor ou militar, a pensão pode ser descontada do salário. Parcelas atrasadas podem entrar de forma parcelada, desde que, somadas à pensão devida, não passem de 50% dos ganhos líquidos.\n(CPC, art. 529)"
+    },
+    {
+      "fundo": "dark",
+      "etiqueta": "Salve",
+      "titulo": "Salve e compartilhe com quem precisa cobrar pensão.",
+      "destaque": [
+        "compartilhe"
+      ],
+      "texto": "Ficou com alguma dúvida? Me chama no direct.",
+      "assinatura": "Raquel Boffano Cunha · Advogada · OAB/SP 557.269"
+    }
+  ],
+  "legenda": "Pensão alimentícia atrasada? Veja o que o Código de Processo Civil prevê sobre a cobrança.\n\n• No cumprimento da decisão, o devedor é intimado para, em 3 dias, pagar o débito, provar que pagou ou justificar a impossibilidade de pagar (art. 528).\n• Sem pagamento nem justificativa aceita, o juiz manda protestar a decisão e pode decretar a prisão civil por 1 a 3 meses (art. 528, §§1º e 3º).\n• Somente a impossibilidade absoluta de pagar justifica o inadimplemento (art. 528, §2º).\n• Pela Súmula 309 do STJ, o débito que autoriza a prisão civil é o das três prestações anteriores ao ajuizamento da execução e das que vencerem durante o processo. Parcelas mais antigas podem ser cobradas por outros meios.\n• Desconto em folha: pode incluir parcelas atrasadas, de forma parcelada, desde que, somadas à pensão devida, não ultrapassem 50% dos ganhos líquidos (art. 529).\n\nConteúdo informativo, que não substitui a análise de um caso concreto. Salve este post e compartilhe com quem precisa cobrar pensão.\n\n#direitodefamilia #pensaoalimenticia #acaodealimentos #advogada #advocacia #saojosedoscampos #sjc #valedoparaiba",
+  "_observacao": "Fontes: Lei 15.479/2026 (Planalto); CC arts. 1.694 e 1.699; Lei 5.478/1968 arts. 1, 2 e 4; CPC arts. 528 e 529; Súmula 309 STJ."
+}
