@@ -11,7 +11,7 @@ body{width:1080px;height:1350px;font-family:'Inter',sans-serif}
 .top{display:flex;justify-content:space-between;font-size:28px;font-weight:600;position:relative}
 .main{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative}
 .kick{font-size:26px;font-weight:700;letter-spacing:6px;text-transform:uppercase;color:#C9A24D}
-h1{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:150px;line-height:1.02;margin:36px 0}
+h1{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:130px;line-height:1.05;margin:36px 0}
 h1 em{font-style:normal;color:#B5707A}
 .bar{width:110px;height:8px;background:#C9A24D;border-radius:4px;margin:10px 0 44px}
 p{font-size:40px;line-height:1.5;color:#CFC6B8;max-width:820px}
