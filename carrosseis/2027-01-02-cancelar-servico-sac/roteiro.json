@@ -1,0 +1,67 @@
+{
+  "titulo": "Contratou fácil e cancelar virou labirinto? Há regras para isso.",
+  "data": "2027-01-02T12:00:00-03:00",
+  "perfil": "raquelboffano_adv",
+  "slides": [
+    {
+      "tipo": "hook",
+      "fundo": "dark",
+      "etiqueta": "Consumidor",
+      "titulo": "Contratou fácil e cancelar virou labirinto? Há regras para isso.",
+      "destaque": [
+        "Há regras"
+      ],
+      "texto": "O novo decreto do SAC está em vigor desde novembro de 2026."
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "Novidade",
+      "titulo": "O Decreto 13.135/2026 trata do atendimento ao consumidor.",
+      "destaque": [
+        "13.135/2026"
+      ],
+      "texto": "Ele substituiu o decreto anterior do SAC e traz regras para o atendimento e para o cancelamento de serviços."
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "Mesmo canal",
+      "titulo": "Cancelar deve ser possível no mesmo meio em que você contratou.",
+      "destaque": [
+        "mesmo meio"
+      ],
+      "texto": "A opção de cancelar deve estar no mesmo menu da contratação. O consumidor não deve ser mandado para outro menu, atendente ou canal."
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "Efeito imediato",
+      "titulo": "O cancelamento vale na hora, em regra.",
+      "destaque": [
+        "na hora"
+      ],
+      "texto": "Há exceção para necessidade técnica justificada. O fornecedor deve informar eventuais multas ou custos."
+    },
+    {
+      "tipo": "quote",
+      "fundo": "dark",
+      "titulo": "“E a multa de fidelidade?”",
+      "texto": "Cancelar é um direito, mas o contrato pode prever multas e condições. Confira o que foi combinado e peça que tudo seja informado com clareza."
+    },
+    {
+      "fundo": "light",
+      "titulo": "Guarde o protocolo e os registros do pedido.",
+      "texto": "Anote data, hora e número de protocolo, e salve prints e conversas. As regras variam conforme o tipo de serviço. Uma advogada analisa o seu caso e orienta o melhor caminho."
+    },
+    {
+      "fundo": "dark",
+      "etiqueta": "Salve",
+      "titulo": "Salve e compartilhe com quem está tentando cancelar algo.",
+      "destaque": [
+        "compartilhe"
+      ],
+      "texto": "Ficou com alguma dúvida? Me chama no direct.",
+      "assinatura": "Raquel Boffano Cunha · Advogada · OAB/SP 557.269"
+    }
+  ],
+  "legenda": "Contratou um serviço com poucos cliques e agora enfrenta dificuldade para cancelar? Vale conhecer as regras do novo decreto do SAC.\n\nO Decreto nº 13.135/2026, em vigor desde novembro de 2026, substituiu o decreto anterior e trouxe regras para o atendimento ao consumidor.\n\nSobre o cancelamento:\n• a opção deve estar no mesmo menu ou canal usado para contratar, sem mandar o consumidor para outro menu, atendente ou canal;\n• o cancelamento tem efeito imediato, salvo necessidade técnica justificada;\n• o fornecedor deve informar eventuais multas ou custos.\n\nO contrato pode prever multa ou condições de permanência, por isso vale conferir o que foi combinado. As regras variam conforme o tipo de serviço.\n\nGuarde data, hora, protocolo, prints e conversas do seu pedido.\n\nSalve este post e compartilhe com quem está tentando cancelar algo.\n\n#direitodoconsumidor #sac #cancelamento #cdc #assinaturas #consumidor #advogada #advocacia #saojosedoscampos #sjc #valedoparaiba",
+  "_observacao": "Rascunho para revisão. Fontes: Decreto 13.135/2026 (Ministério da Justiça e Segurança Pública; Mattos Filho). Alcance do decreto por tipo de serviço não confirmado."
+}
