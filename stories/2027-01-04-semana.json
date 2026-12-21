@@ -2,9 +2,9 @@
   {
     "data": "2027-01-04",
     "etiqueta": "Pergunte",
-    "titulo": "Dúvida sobre pensão alimentícia?",
+    "titulo": "Qual é a sua dúvida? Consumidor ou pensão.",
     "destaque": [
-      "pensão alimentícia"
+      "dúvida"
     ],
     "texto": "Me envie por direct. As perguntas mais frequentes viram posts aqui no perfil.",
     "fundo": "light"
@@ -22,21 +22,21 @@
   {
     "data": "2027-01-06",
     "etiqueta": "Você sabia?",
-    "titulo": "Não há percentual fixo de pensão previsto em lei.",
+    "titulo": "Produto essencial com defeito? Não precisa esperar 30 dias.",
     "destaque": [
-      "percentual fixo"
+      "não precisa esperar"
     ],
-    "texto": "O valor considera a necessidade de quem pede e os recursos de quem paga (Código Civil, art. 1.694, §1º).",
+    "texto": "Nesse caso, o consumidor pode usar de imediato as opções de troca, devolução ou abatimento (CDC, art. 18, §3º).",
     "fundo": "light"
   },
   {
     "data": "2027-01-07",
-    "etiqueta": "Pensão",
-    "titulo": "Ação de alimentos: quem pode pedir?",
+    "etiqueta": "Compras",
+    "titulo": "Comprou na promoção e veio com defeito?",
     "destaque": [
-      "quem pode pedir"
+      "com defeito"
     ],
-    "texto": "Hoje no feed: como funciona o pedido e como o valor é definido.",
+    "texto": "Hoje no feed: o que o CDC prevê sobre prazos e opções do consumidor.",
     "fundo": "dark"
   },
   {
@@ -62,11 +62,11 @@
   {
     "data": "2027-01-10",
     "etiqueta": "Dica de domingo",
-    "titulo": "O direito a alimentos não pode ser renunciado.",
+    "titulo": "Guarde a nota fiscal das suas compras.",
     "destaque": [
-      "não pode ser renunciado"
+      "nota fiscal"
     ],
-    "texto": "Ele pode deixar de ser exercido, mas a renúncia é vedada (Código Civil, art. 1.707).",
+    "texto": "Ela comprova a compra e a data de entrega, que marca o início do prazo para reclamar (CDC, art. 26, §1º).",
     "fundo": "light"
   }
 ]
