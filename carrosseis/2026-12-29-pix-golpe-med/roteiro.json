@@ -1,0 +1,67 @@
+{
+  "titulo": "Caiu em golpe no Pix? Você tem 80 dias para acionar o banco",
+  "data": "2026-12-29T12:00:00-03:00",
+  "perfil": "raquelboffano_adv",
+  "slides": [
+    {
+      "tipo": "hook",
+      "fundo": "dark",
+      "etiqueta": "Golpes e fraudes",
+      "titulo": "Caiu em golpe no Pix? Você tem 80 dias para acionar o banco.",
+      "destaque": [
+        "80 dias"
+      ],
+      "texto": "Conheça o MED, o Mecanismo Especial de Devolução do Banco Central."
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "O que é",
+      "titulo": "O MED é um caminho para tentar recuperar o valor.",
+      "destaque": [
+        "tentar recuperar"
+      ],
+      "texto": "É o procedimento do Pix para casos de fraude, golpe ou falha operacional. Você pede ao seu banco, e as instituições analisam o caso."
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "Prazo",
+      "titulo": "O pedido vale para Pix feito há até 80 dias.",
+      "destaque": [
+        "80 dias"
+      ],
+      "texto": "A contagem parte da data da transferência original. O bloqueio alcança o que ainda estiver disponível na conta que recebeu.\n(Guia de devoluções do Pix, BCB)"
+    },
+    {
+      "fundo": "light",
+      "etiqueta": "Como funciona",
+      "titulo": "O banco de quem recebeu tem até 7 dias para analisar.",
+      "destaque": [
+        "7 dias"
+      ],
+      "texto": "São 7 dias corridos. A devolução depende de haver saldo na conta do recebedor, então não há garantia de recuperar tudo."
+    },
+    {
+      "tipo": "quote",
+      "fundo": "dark",
+      "titulo": "“Fiz o Pix para a pessoa errada. O MED resolve?”",
+      "texto": "Em regra, não. O MED não cobre envio por engano nem desacordo comercial, como produto diferente do combinado."
+    },
+    {
+      "fundo": "light",
+      "titulo": "Guarde as provas e registre tudo.",
+      "texto": "Comprovante, conversas, prints e protocolo do atendimento ajudam a entender o seu caso. Cada situação tem detalhes que mudam a resposta."
+    },
+    {
+      "fundo": "dark",
+      "etiqueta": "Salve",
+      "titulo": "Salve e compartilhe com quem usa Pix todo dia.",
+      "destaque": [
+        "compartilhe"
+      ],
+      "texto": "Dúvida sobre o seu caso? Procure orientação profissional.",
+      "assinatura": "Raquel Boffano Cunha · Advogada · OAB/SP 557.269"
+    }
+  ],
+  "legenda": "Caiu em golpe no Pix? O Banco Central prevê um procedimento para esses casos: o MED, Mecanismo Especial de Devolução.\n\nEm situações de fraude, golpe ou falha operacional, a vítima pode pedir ao próprio banco a abertura do MED em até 80 dias da transferência original. O banco de quem recebeu bloqueia o valor disponível na conta e tem até 7 dias corridos para analisar o caso. A devolução depende de haver saldo, então não há garantia de recuperar o valor total.\n\nEm regra, o MED não cobre Pix enviado por engano a outra pessoa nem desacordo comercial, como produto diferente do combinado.\n\nGuarde comprovante, conversas, prints e protocolos. Cada caso tem detalhes.\n\nSalve este post e compartilhe com quem usa Pix no dia a dia.\n\n#pix #golpedopix #med #bancocentral #direitodoconsumidor #consumidor #seguranca #advogada #advocacia #saojosedoscampos #sjc #valedoparaiba",
+  "_observacao": "Fontes: Guia de devoluções do Pix (BCB, Guia_MED.pdf, v4.4); Agência Brasil 01/09/2026."
+}
