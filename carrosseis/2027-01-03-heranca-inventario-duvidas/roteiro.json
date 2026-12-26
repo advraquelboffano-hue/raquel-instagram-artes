@@ -1,0 +1,31 @@
+{
+  "titulo": "Herança e inventário: 5 dúvidas que aparecem em muitas famílias",
+  "data": "2027-01-03T12:00:00-03:00",
+  "perfil": "raquelboffano_adv",
+  "slides": [
+    {"tipo": "hook", "fundo": "dark", "etiqueta": "Herança e inventário",
+     "titulo": "Herança e inventário: 5 dúvidas que aparecem em muitas famílias.", "destaque": ["5 dúvidas"],
+     "texto": "Respostas simples, com base no que a lei prevê."},
+    {"fundo": "light", "etiqueta": "Prazo",
+     "titulo": "Existe prazo para abrir o inventário?", "destaque": ["prazo"],
+     "texto": "Sim. O Código de Processo Civil prevê a abertura em até 2 meses a contar do falecimento. Passado o prazo, podem surgir consequências, como multa. Cada caso tem detalhes.\n(CPC, art. 611)"},
+    {"fundo": "light", "etiqueta": "Cartório",
+     "titulo": "Dá para fazer o inventário em cartório?", "destaque": ["cartório"],
+     "texto": "Dá, quando todos os herdeiros são maiores, capazes e estão de acordo. Se houver conflito, o caminho é o inventário judicial.\n(CPC, art. 610; Código Civil, art. 2.015)"},
+    {"fundo": "light", "etiqueta": "Bem descoberto depois",
+     "titulo": "E se aparecer outro bem depois da partilha?", "destaque": ["outro bem"],
+     "texto": "Pode haver a sobrepartilha, uma nova partilha só desses bens.\n(CPC, arts. 669 e 670)"},
+    {"tipo": "quote", "fundo": "dark",
+     "titulo": "“Fui deixado de fora do inventário.”",
+     "texto": "O herdeiro excluído pode pedir o reconhecimento do seu direito na ação de petição de herança. (Código Civil, art. 1.824)"},
+    {"fundo": "light", "etiqueta": "Venda",
+     "titulo": "Posso vender minha parte antes do fim do inventário?", "destaque": ["minha parte"],
+     "texto": "A cessão de direitos hereditários exige escritura pública e pode ter efeitos fiscais. Entenda o seu caso antes de assinar.\n(Código Civil, art. 1.793)"},
+    {"fundo": "dark", "etiqueta": "Dúvidas",
+     "titulo": "Ficou com dúvida? Me chama no direct.", "destaque": ["direct"],
+     "texto": "As respostas são informativas. Cada caso exige análise individual.",
+     "assinatura": "Raquel Boffano Cunha · Advogada · OAB/SP 557.269"}
+  ],
+  "legenda": "Herança e inventário geram muitas dúvidas. Reunimos cinco delas, com o que a lei prevê.\n\nO inventário deve ser aberto em até 2 meses a contar do falecimento (CPC, art. 611). Pode ser feito em cartório quando todos os herdeiros são maiores, capazes e estão de acordo; havendo conflito, é judicial (CPC, art. 610). Bens descobertos depois da partilha podem ser objeto de sobrepartilha (CPC, arts. 669 e 670). O herdeiro deixado de fora pode buscar seu direito pela ação de petição de herança (Código Civil, art. 1.824). E a cessão de direitos hereditários exige escritura pública (Código Civil, art. 1.793).\n\nEste conteúdo é informativo. Cada situação tem detalhes que mudam a resposta.\n\nFicou com alguma dúvida? Me chama no direct. Salve este post e compartilhe com quem precisa.\n\n#heranca #inventario #direitodefamilia #sucessoes #advogada #advocacia #saojosedoscampos #sjc #valedoparaiba",
+  "_observacao": "Conteúdo original, criado a partir do tema (não copia texto ou formato de terceiros). Fontes: Cartilha de Partilha e Inventário, TJSP; CPC arts. 610, 611, 669, 670; CC arts. 1.793, 1.824, 2.015."
+}
